@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "audio-prompts-allergen-awareness-dyslexia",
+      "title": "Audio Prompts for Allergen Awareness with Employees With Dyslexia",
+      "date": "2026-11-29",
+      "summary": "Using brief audio cues can make allergen training more accessible for employees with dyslexia while strengthening overall kitchen safety.",
+      "file": "posts/2026-11-29-audio-prompts-allergen-awareness-dyslexia.md",
+      "image": "images/headers/inclusion.svg",
+      "status": "published"
+    },
+    {
       "slug": "color-coded-temperature-checks-dyslexia",
       "title": "Color Coded Temperature Checks for Employees With Dyslexia",
       "date": "2026-11-27",

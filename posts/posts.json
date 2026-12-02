@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "plain-language-allergen-awareness-traumatic-brain-injury",
+      "title": "Plain Language Allergen Awareness for Employees With Traumatic Brain Injury",
+      "date": "2026-12-02",
+      "summary": "Using concise, readable guidance makes allergen safety training accessible for employees with traumatic brain injury and improves kitchen safety for all.",
+      "file": "posts/2026-12-02-plain-language-allergen-awareness-traumatic-brain-injury.md",
+      "image": "images/headers/clarity.svg",
+      "status": "published"
+    },
+    {
       "slug": "audio-prompts-allergen-awareness-dyslexia",
       "title": "Audio Prompts for Allergen Awareness with Employees With Dyslexia",
       "date": "2026-11-29",

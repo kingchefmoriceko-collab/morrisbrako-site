@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "stepwise-date-labeling-intellectual-disabilities",
+      "title": "Stepwise Date Labeling for Employees With Intellectual Disabilities",
+      "date": "2026-12-04",
+      "summary": "Breaking the date labeling process into clear steps enables employees with intellectual disabilities to maintain food safety reliably.",
+      "file": "posts/2026-12-04-stepwise-date-labeling-intellectual-disabilities.md",
+      "image": "images/headers/clarity.svg",
+      "status": "published"
+    },
+    {
       "slug": "plain-language-allergen-awareness-traumatic-brain-injury",
       "title": "Plain Language Allergen Awareness for Employees With Traumatic Brain Injury",
       "date": "2026-12-02",

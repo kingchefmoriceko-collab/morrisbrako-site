@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "captioned-video-modeling-cleaning-deaf-employees",
+      "title": "Captioned Video Modeling for Cleaning With Deaf Employees",
+      "date": "2026-12-05",
+      "summary": "Using captioned video modeling makes cleaning and sanitizing training accessible for Deaf employees and improves safety for the whole kitchen.",
+      "file": "posts/2026-12-05-captioned-video-modeling-cleaning-deaf-employees.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "stepwise-date-labeling-intellectual-disabilities",
       "title": "Stepwise Date Labeling for Employees With Intellectual Disabilities",
       "date": "2026-12-04",

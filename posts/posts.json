@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "color-coded-handwashing-guides-dyslexia",
+      "title": "Color Coded Handwashing Guides for Employees With Dyslexia",
+      "date": "2026-12-08",
+      "summary": "Using color coded visual guides makes handwashing and glove use clearer and more reliable for employees with dyslexia.",
+      "file": "posts/2026-12-08-color-coded-handwashing-guides-dyslexia.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "captioned-video-modeling-cleaning-deaf-employees",
       "title": "Captioned Video Modeling for Cleaning With Deaf Employees",
       "date": "2026-12-05",

@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "task-analysis-physical-disability-kitchen-cleaning",
+      "title": "Task Analysis for Physical Disability Employees in Kitchen Cleaning",
+      "date": "2026-12-10",
+      "summary": "Breaking cleaning tasks into clear steps enables employees with physical disabilities to work safely and efficiently while supporting overall kitchen hygiene.",
+      "file": "posts/2026-12-10-task-analysis-physical-disability-kitchen-cleaning.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "color-coded-handwashing-guides-dyslexia",
       "title": "Color Coded Handwashing Guides for Employees With Dyslexia",
       "date": "2026-12-08",

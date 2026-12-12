@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "tactile-allergen-guides-blind-kitchen-employees",
+      "title": "Tactile Allergen Guides for Blind Kitchen Employees",
+      "date": "2026-12-12",
+      "summary": "Using tactile labeling and braille checklists to teach allergen awareness to blind employees creates a safer and more inclusive kitchen.",
+      "file": "posts/2026-12-12-tactile-allergen-guides-blind-kitchen-employees.md",
+      "image": "images/headers/inclusion.svg",
+      "status": "published"
+    },
+    {
       "slug": "task-analysis-physical-disability-kitchen-cleaning",
       "title": "Task Analysis for Physical Disability Employees in Kitchen Cleaning",
       "date": "2026-12-10",

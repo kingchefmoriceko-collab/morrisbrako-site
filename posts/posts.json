@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "job-coaching-supports-personal-hygiene-intellectual-disabili",
+      "title": "Job Coaching Supports Personal Hygiene for Employees With Intellectual Disabilities",
+      "date": "2026-12-14",
+      "summary": "Effective job coaching can help employees with intellectual disabilities meet personal hygiene standards and report illness confidently.",
+      "file": "posts/2026-12-14-job-coaching-supports-personal-hygiene-intellectual-disabili.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "tactile-allergen-guides-blind-kitchen-employees",
       "title": "Tactile Allergen Guides for Blind Kitchen Employees",
       "date": "2026-12-12",

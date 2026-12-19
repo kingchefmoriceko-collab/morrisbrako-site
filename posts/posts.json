@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "color-coded-allergen-awareness-autistic-employees",
+      "title": "Color Coded Allergen Awareness for Autistic Kitchen Employees",
+      "date": "2026-12-19",
+      "summary": "Using color coded visual supports makes allergen safety clearer for autistic staff.",
+      "file": "posts/2026-12-19-color-coded-allergen-awareness-autistic-employees.md",
+      "image": "images/headers/clarity.svg",
+      "status": "published"
+    },
+    {
       "slug": "task-analysis-temperature-control-mobility-impairments",
       "title": "Task Analysis Supports Temperature Control for Employees With Mobility Impairments",
       "date": "2026-12-16",

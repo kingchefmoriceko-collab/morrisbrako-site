@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "hands-on-demonstration-supports-cleaning-physical-disabiliti",
+      "title": "Hands On Demonstration Supports Cleaning for Employees With Physical Disabilities",
+      "date": "2026-12-21",
+      "summary": "Practical hands-on demos and peer mentors make cleaning tasks safe and accessible for employees with physical disabilities.",
+      "file": "posts/2026-12-21-hands-on-demonstration-supports-cleaning-physical-disabiliti.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "color-coded-allergen-awareness-autistic-employees",
       "title": "Color Coded Allergen Awareness for Autistic Kitchen Employees",
       "date": "2026-12-19",

@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "plain-language-thermometer-training-autistic-employees",
+      "title": "Plain Language Thermometer Training for Autistic Kitchen Employees",
+      "date": "2026-12-23",
+      "summary": "Using clear, step-by-step language to teach thermometer use helps autistic employees maintain food safety standards.",
+      "file": "posts/2026-12-23-plain-language-thermometer-training-autistic-employees.md",
+      "image": "images/headers/temperature.svg",
+      "status": "published"
+    },
+    {
       "slug": "hands-on-demonstration-supports-cleaning-physical-disabiliti",
       "title": "Hands On Demonstration Supports Cleaning for Employees With Physical Disabilities",
       "date": "2026-12-21",

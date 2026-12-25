@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "captioned-video-modeling-handwashing-deaf-employees",
+      "title": "Captioned Video Modeling for Handwashing With Deaf Employees",
+      "date": "2026-12-25",
+      "summary": "Using captioned video training makes handwashing instruction clear and accessible for Deaf kitchen staff.",
+      "file": "posts/2026-12-25-captioned-video-modeling-handwashing-deaf-employees.md",
+      "image": "images/headers/hygiene.svg",
+      "status": "published"
+    },
+    {
       "slug": "plain-language-thermometer-training-autistic-employees",
       "title": "Plain Language Thermometer Training for Autistic Kitchen Employees",
       "date": "2026-12-23",

@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "pictorial-checklists-temperature-control-deaf-employees",
+      "title": "Pictorial Checklists Aid Temperature Control For Deaf Kitchen Employees",
+      "date": "2026-12-29",
+      "summary": "Using visual checklists makes thermometer use and temperature monitoring accessible for Deaf employees in foodservice.",
+      "file": "posts/2026-12-29-pictorial-checklists-temperature-control-deaf-employees.md",
+      "image": "images/headers/temperature.svg",
+      "status": "published"
+    },
+    {
       "slug": "interactive-checks-support-cross-contamination-training-memo",
       "title": "Interactive Checks Support Cross Contamination Training for Employees With Memory Challenges",
       "date": "2026-12-27",

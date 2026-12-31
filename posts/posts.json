@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "audio-prompts-temperature-control-blind-employees",
+      "title": "Audio Prompts Enable Temperature Control for Blind Kitchen Employees",
+      "date": "2026-12-31",
+      "summary": "Using spoken temperature cues helps blind kitchen staff monitor food safety accurately and confidently.",
+      "file": "posts/2026-12-31-audio-prompts-temperature-control-blind-employees.md",
+      "image": "images/headers/temperature.svg",
+      "status": "published"
+    },
+    {
       "slug": "pictorial-checklists-temperature-control-deaf-employees",
       "title": "Pictorial Checklists Aid Temperature Control For Deaf Kitchen Employees",
       "date": "2026-12-29",

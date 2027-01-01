@@ -1,6 +1,15 @@
 {
   "posts": [
     {
+      "slug": "peer-mentors-guide-neurodivergent-receiving-storage",
+      "title": "Peer Mentors Guide Neurodivergent Kitchen Staff Through Receiving and Storage",
+      "date": "2027-01-01",
+      "summary": "Using peer mentors to teach receiving and storage creates a reliable, inclusive food safety routine for neurodivergent employees.",
+      "file": "posts/2027-01-01-peer-mentors-guide-neurodivergent-receiving-storage.md",
+      "image": "images/headers/inclusion.svg",
+      "status": "published"
+    },
+    {
       "slug": "audio-prompts-temperature-control-blind-employees",
       "title": "Audio Prompts Enable Temperature Control for Blind Kitchen Employees",
       "date": "2026-12-31",
